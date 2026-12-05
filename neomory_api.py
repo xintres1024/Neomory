@@ -144,7 +144,7 @@ class Client:
     def _request(self, system, user, instruction):
         """Build (url, body, headers) for the configured protocol."""
         base_headers = {"Content-Type": "application/json", "Accept": "application/json",
-                        "User-Agent": USER_AGENT}
+                        "User-Agent": os.getenv("NEOMORY_USER_AGENT", USER_AGENT)}
         if self._format == "anthropic":
             body = {"model": self._model, "max_tokens": self._max_tokens,
                     "system": system + instruction,
