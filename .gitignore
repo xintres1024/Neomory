@@ -1,0 +1,33 @@
+# Local credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local game state, generated newspapers and test artifacts
+*_save.json
+*.db
+*.db-*
+*.log
+*.tmp
+five_test_*/
+five_demo_output/
+neomory_output/
+
+# Archived seven-day version and design source documents
+第一版_七日原型/
+*.pdf
+*.docx
+update_scene_schedule.py
+
+# OS metadata
+.DS_Store
+Thumbs.db
