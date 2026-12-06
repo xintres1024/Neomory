@@ -1,33 +1,49 @@
-# Local credentials
+# Windows 桌面发布包附带的 NW.js 运行时
+# 保留同一目录下的网页入口、游戏脚本、数据与素材。
+/Neomory-Windows-x64/*.dll
+/Neomory-Windows-x64/*.exe
+/Neomory-Windows-x64/*.nexe
+/Neomory-Windows-x64/*.pak
+/Neomory-Windows-x64/icudtl.dat
+/Neomory-Windows-x64/v8_context_snapshot.bin
+/Neomory-Windows-x64/credits.html
+/Neomory-Windows-x64/Dictionaries/
+/Neomory-Windows-x64/locales/
+/Neomory-Windows-x64/pnacl/
+/Neomory-Windows-x64/swiftshader/
+
+# RPG Maker MZ 本地存档和设置
+/Neomory-Windows-x64/save/
+*.rmmzsave
+*.rmmzsave_
+
+# NW.js 和 Chromium 本地数据
+/Neomory-Windows-x64/User Data/
+/Neomory-Windows-x64/Local Storage/
+/Neomory-Windows-x64/IndexedDB/
+/Neomory-Windows-x64/Cache/
+/Neomory-Windows-x64/Code Cache/
+/Neomory-Windows-x64/GPUCache/
+/Neomory-Windows-x64/Crashpad/
+
+# 本机密钥与调试文件
 .env
 .env.*
 !.env.example
 *.pem
 *.key
-
-# Python / tooling
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
-
-# Local game state, generated newspapers and test artifacts
-*_save.json
-*.db
-*.db-*
 *.log
 *.tmp
-five_test_*/
-five_demo_output/
-neomory_output/
+*.dmp
 
-# Archived seven-day version and design source documents
-第一版_七日原型/
-*.pdf
-*.docx
-update_scene_schedule.py
-
-# OS metadata
+# 开发工具与系统文件
+node_modules/
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# 仓库根目录的本地试玩压缩包
+/Neomory-Windows-x64*.zip
+/Neomory-Windows-x64*.7z

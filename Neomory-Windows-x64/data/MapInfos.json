@@ -1,0 +1,13 @@
+[
+null,
+{"id":1,"expanded":false,"name":"MAP001","order":1,"parentId":0,"scrollX":411.55555555555554,"scrollY":320.8888888888889},
+{"id":2,"expanded":false,"name":"记忆商店","order":2,"parentId":0,"scrollX":408,"scrollY":312},
+{"id":3,"expanded":true,"name":"小镇全景","order":3,"parentId":0,"scrollX":982.8,"scrollY":626.4},
+{"id":4,"expanded":false,"name":"社区房间","order":4,"parentId":3,"scrollX":480,"scrollY":360},
+{"id":5,"expanded":false,"name":"铁匠铺","order":5,"parentId":3,"scrollX":973.1999999999999,"scrollY":621.6},
+{"id":6,"expanded":false,"name":"木匠铺","order":6,"parentId":3,"scrollX":408,"scrollY":312},
+{"id":7,"expanded":false,"name":"钟表修理间","order":7,"parentId":3,"scrollX":973.1999999999999,"scrollY":621.6},
+{"id":8,"expanded":false,"name":"苗圃","order":8,"parentId":3,"scrollX":408,"scrollY":312},
+{"id":9,"expanded":false,"name":"纽来咖啡馆","order":9,"parentId":3,"scrollX":480,"scrollY":360},
+{"id":10,"expanded":false,"name":"露露的深夜酒吧","order":10,"parentId":3,"scrollX":480,"scrollY":360}
+]
